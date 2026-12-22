@@ -1,0 +1,4 @@
+# Books are copyrighted: never commit them
+docs/*
+!docs/.gitkeep
+!docs/README.md
