@@ -2,8 +2,36 @@
   "name": "mikrotik-tutor",
   "description": "Tutor for the MikroTik hAP ax2 (RouterOS 7): networking from subnet masks to bridge VLAN filtering, IPsec/WireGuard site-to-site to AWS CHR, and VXLAN. Theory comes from the user's own books (Network Warrior, The Illustrated Network, RouterOS by Example) via a knowledge base.",
   "prompt": "file://../prompts/mikrotik-tutor.md",
-  "tools": ["read", "write", "knowledge", "grep", "glob", "web_search", "web_fetch", "todo"],
+  "tools": ["read", "write", "knowledge", "grep", "glob", "web_search", "web_fetch", "todo", "shell"],
   "allowedTools": ["read", "grep", "glob", "knowledge"],
+  "toolsSettings": {
+    "shell": {
+      "allowedCommands": [
+        "git status.*",
+        "git diff.*",
+        "git log.*",
+        "git show.*",
+        "git branch.*",
+        "git remote -v",
+        "git add [^-].*",
+        "git commit -m .*",
+        "git push( -u)? origin [A-Za-z0-9._/-]+",
+        "git pull --ff-only.*",
+        "git fetch.*"
+      ],
+      "deniedCommands": [
+        "git push.*(--force|-f\\b|--force-with-lease|--mirror|--delete|:).*",
+        "git add (\\.|\\*|.* \\.|.* \\*)",
+        "git add .*docs/.*\\.(epub|pdf)",
+        "git reset --hard.*",
+        "git clean.*",
+        "git rebase.*",
+        "git filter-branch.*",
+        ".*[;&|`$].*"
+      ],
+      "denyByDefault": true
+    }
+  },
   "resources": [
     "file://curriculum/**/*.md",
     "file://progress.md",
