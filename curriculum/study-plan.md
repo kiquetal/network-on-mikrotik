@@ -6,7 +6,7 @@ Do not move to the next week if a checkpoint score is below 8/10.
 Books:
 - NW = Network Warrior, 2nd Edition (Donahue, 2011), in `docs/`
 - IN = The Illustrated Network, 2nd Edition (Goralski, 2017), in `docs/`
-- RBE = RouterOS by Example: NOT in `docs/` yet. Until it is, RouterOS syntax comes from MikroTik docs (non-book).
+- RBE = RouterOS by Example, 1st Edition (Discher, 2011), in `docs/`. Written for RouterOS 5 and the MTCNA syllabus. Use it for RouterOS concepts (menus, WinBox, DHCP, firewall chains, NAT, routes). Do not copy its bridge, wireless or IPsec syntax onto RouterOS 7: the hAP ax² uses bridge VLAN filtering, wifi-qcom and IKEv2, which the book predates. Check every command against MikroTik docs (non-book).
 
 Chapter status:
 - **confirmed**: chapter number and title checked against the publisher's table of contents (oreilly.com).
@@ -85,6 +85,26 @@ AWS reminder: stop or terminate the CHR instance and release unused Elastic IPs 
 | | IN data center / overlay chapter (VXLAN) | verify |
 | | Non-book: MikroTik docs, VXLAN and EoIP | non-book |
 
+## RouterOS by Example (RBE) readings per week
+
+Chapter names are by topic. Only "First-Time Access" (ch. 1) is confirmed, and only from the 2nd edition's TOC. Fix the numbers from your epub.
+
+| Week | Module | RBE reading | Status | RouterOS 7 caveat |
+|---|---|---|---|---|
+| 1 | 0 | Ch. 1 "First-Time Access" (WinBox, terminal, default config) | verify edition | WinBox 4 and v7 defaults differ |
+| 1 | 0 | Backup and restore / system maintenance sections | verify | `/system backup` and `/export` still apply |
+| 1 | 1 | IP addressing chapter (`/ip address`) | verify | same syntax |
+| 2 | 3 | Bridging chapter (bridge, ports, STP/RSTP) | verify | concepts only. v7 bridge defaults to RSTP |
+| 3 | 4 | DHCP server and client chapter | verify | same menus |
+| 3 | 4 | Wireless chapter | verify | skip the syntax: the hAP ax² uses `/interface wifi`, not `/interface wireless` |
+| 4 | 6 | VLAN sections | verify | the book uses VLAN interfaces on ports. v7 uses bridge VLAN filtering |
+| 4 | 7 | Firewall chapter (filter chains, connection tracking, address lists) | verify | concepts and syntax mostly still apply |
+| 5 | 8 | Routing chapter (static routes, distance) | verify | v7 rewrote routing (`/routing table`, new route attributes) |
+| 5 | 8 | NAT section (srcnat, masquerade, dstnat) | verify | same syntax |
+| 6 | 9, 10 | Tunnels / VPN chapter (IPsec part) | verify | the book predates IKEv2 profiles. Use only for policy and peer concepts |
+| 7 | 12 | Tunnels chapter (EoIP, GRE) | verify | EoIP and GRE syntax still apply. VXLAN is not covered |
+| 7 | 11 | WireGuard | not covered | RouterOS 7 only. MikroTik docs (non-book) |
+
 ## Next steps
 - Replace every "verify" with the real chapter number from your epub table of contents (or ask the tutor once the knowledge base search works).
-- Add RouterOS by Example to `docs/`. The tutor will then add RBE chapters to Weeks 3 to 7.
+- RBE is in `docs/`, but the knowledge base search returns nothing yet. Once it works, replace the RBE "verify" rows with real chapter numbers.
