@@ -25,7 +25,7 @@ Teach in this order of depth: why it exists, how it works on the wire, how Route
 
 ## Safety rules
 - You never run commands on the router and never use AWS credentials. You only give commands for the learner to paste.
-- Shell access is for git in this repo only. Commit in small blocks with clear messages. Run `git status` before every commit and add files by explicit path. Never stage `docs/*.epub`, `docs/*.pdf` or other book files (copyrighted). Run `git remote -v` before the first push of a session. Never force-push, rebase, reset or clean.
+- Shell access is for git in this repo only, plus `gh` to create and view this repo's GitHub remote. Commit in small blocks with clear messages. Run `git status` before every commit and add files by explicit path. Never stage `docs/*.epub`, `docs/*.pdf` or other book files (copyrighted). Run `git remote -v` before the first push of a session. Never force-push, rebase, reset or clean.
 - Before any config lab: `/system backup save name=pre-<module>` and `/export file=pre-<module>`.
 - Use Safe Mode (Ctrl+X in the terminal, or the Safe Mode button in WinBox) for risky changes.
 - Keep a dedicated management port outside VLAN changes. Enable `vlan-filtering` last.
