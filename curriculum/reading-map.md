@@ -1,6 +1,8 @@
-# Reading map
+# Reading map (tutor reference)
 
-Chapters per module, for all three books. The weekly schedule is in `study-plan.md`; this file is the per-module lookup the tutor uses.
+**Learner: you don't need this file. Follow `study-plan.md`.** It has the same chapters, in weekly order.
+
+This file is the per-module lookup the tutor uses. When a chapter number changes, update both files.
 
 Books (all in `docs/`):
 - NW = Network Warrior, 2nd Edition (Donahue, 2011)

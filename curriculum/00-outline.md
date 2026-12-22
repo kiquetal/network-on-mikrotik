@@ -1,7 +1,7 @@
 # Curriculum outline
 
 Self-paced, about 1 hour per module. Each module follows: reading, questions, diagram, lab, checkpoint, recap.
-Reading assignments come from `reading-map.md`. Replace the provisional entries with real chapter titles once your books are in `docs/`.
+Reading assignments are in `study-plan.md`, by week.
 
 | # | Module | Goal | Prerequisites | Lab | Checkpoint |
 |---|---|---|---|---|---|

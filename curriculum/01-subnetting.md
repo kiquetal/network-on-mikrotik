@@ -3,7 +3,7 @@
 Goal: given any IPv4 address and prefix, find the network, broadcast, host range and host count, and split a block into subnets.
 
 ## 1. Reading (from your books)
-Ask the tutor for the exact chapters. Provisional: The Illustrated Network (IP addressing), Network Warrior (subnetting sections), RouterOS by Example (addresses).
+See Week 1, Module 1 in `study-plan.md`.
 
 ## 2. Worked example
 192.168.10.77/26
