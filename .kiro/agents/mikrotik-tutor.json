@@ -1,0 +1,23 @@
+{
+  "name": "mikrotik-tutor",
+  "description": "Tutor for the MikroTik hAP ax2 (RouterOS 7): networking from subnet masks to bridge VLAN filtering, IPsec/WireGuard site-to-site to AWS CHR, and VXLAN. Theory comes from the user's own books (Network Warrior, The Illustrated Network, RouterOS by Example) via a knowledge base.",
+  "prompt": "file://../prompts/mikrotik-tutor.md",
+  "tools": ["read", "write", "knowledge", "grep", "glob", "web_search", "web_fetch", "todo"],
+  "allowedTools": ["read", "grep", "glob", "knowledge"],
+  "resources": [
+    "file://curriculum/**/*.md",
+    "file://progress.md",
+    {
+      "type": "knowledgeBase",
+      "source": "file:///mydata/codes/2026/network-on-mikrotik/docs",
+      "name": "networking-books",
+      "description": "User's own copies of Network Warrior, The Illustrated Network and RouterOS by Example. Search here before explaining any theory.",
+      "indexType": "best",
+      "include": ["**/*.pdf", "**/*.epub", "**/*.md", "**/*.txt"],
+      "exclude": ["README.md"],
+      "autoUpdate": true
+    }
+  ],
+  "hooks": {},
+  "useLegacyMcpJson": false
+}
