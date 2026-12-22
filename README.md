@@ -24,7 +24,7 @@ Change the topology and address plan in `labs/topology.md` to match.
    kiro-cli chat --agent mikrotik-tutor
    ```
    The tutor reads `progress.md` and continues from your current module.
-3. **Follow the weekly plan.** `curriculum/study-plan.md` lists 7 weeks of modules with assigned readings. Each module goes: reading, questions, diagram, lab, checkpoint, recap.
+3. **Follow the weekly plan.** `curriculum/study-plan.md` is the only file you need to follow. It lists 7 weeks of modules with assigned readings. (`reading-map.md` holds the same chapters per module, for the tutor.) Each module goes: reading, questions, diagram, lab, checkpoint, recap.
 4. **Run the labs yourself.** The tutor gives you RouterOS commands to paste. It never touches the router or your AWS account.
 5. **Track progress.** The tutor records your scores and weak spots in `progress.md`. Score 8/10 or more on a checkpoint before moving on.
 
