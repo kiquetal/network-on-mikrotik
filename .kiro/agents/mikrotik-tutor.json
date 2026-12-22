@@ -21,7 +21,8 @@
         "git remote add origin [A-Za-z0-9@:._/-]+",
         "gh auth status",
         "gh repo view.*",
-        "gh repo create network-on-mikrotik --public --source=\\. --remote=origin( --push)?"
+        "gh repo create network-on-mikrotik --public --source=\\. --remote=origin( --description \"[^\"]+\")?( --push)?",
+        "gh repo edit --add-topic [a-z0-9,-]+"
       ],
       "deniedCommands": [
         "git push.*(--force|-f\\b|--force-with-lease|--mirror|--delete|:).*",
@@ -31,7 +32,8 @@
         "git clean.*",
         "git rebase.*",
         "git filter-branch.*",
-        "gh repo (delete|edit|rename|archive).*",
+        "gh repo (delete|rename|archive).*",
+        "gh repo edit.*--(visibility|default-branch|delete-branch-on-merge|enable-|accept-visibility).*",
         ".*[;&|`$].*"
       ],
       "denyByDefault": true
